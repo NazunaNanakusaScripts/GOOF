@@ -11,10 +11,10 @@ local ContentProvider = game:GetService("ContentProvider")
 
 local pg = player:WaitForChild("PlayerGui", 10)
 if not pg then
-    warn("[Nazuna MAP5] PlayerGui not found")
+    warn("[Nazuna CHAPTER 1] PlayerGui not found")
     return
 end
-print("[Nazuna MAP5] Script loaded")
+print("[Nazuna CHAPTER 1] Script loaded")
 
 local brand = "Nazuna Nanakusa"
 local mint = Color3.fromRGB(149, 240, 201)
@@ -111,7 +111,7 @@ local introCaption = label(intro, "Mode", "Made by Nazuna Nanakusa Script", UDim
     UDim2.fromOffset(350, 28), mint, 15)
 introCaption.ZIndex = 4
 introCaption.TextXAlignment = Enum.TextXAlignment.Center
-local buildLabel = label(intro, "Map", "MAP 5", UDim2.fromOffset(40, 282),
+local buildLabel = label(intro, "ONLY", "CHAPTER 1", UDim2.fromOffset(40, 282),
     UDim2.fromOffset(350, 24), mint, 14)
 buildLabel.Font = Enum.Font.GothamBold
 buildLabel.TextXAlignment = Enum.TextXAlignment.Center
