@@ -197,7 +197,7 @@ make("UIGradient", accentLine, {Color = ColorSequence.new(mint, Color3.fromRGB(1
 local headerTitle = label(titleBar, "Brand", brand, UDim2.fromOffset(16, 10), UDim2.new(1, -62, 0, 20), paper, 14)
 headerTitle.Font = Enum.Font.GothamBold
 fitText(headerTitle, 14)
-label(titleBar, "Subtitle", "MAP 5", UDim2.fromOffset(16, 30), UDim2.new(1, -62, 0, 14), Color3.fromRGB(151, 176, 176), 10)
+label(titleBar, "Subtitle", "CHAPTER 1 Only", UDim2.fromOffset(16, 30), UDim2.new(1, -62, 0, 14), Color3.fromRGB(151, 176, 176), 10)
 
 local minimize = make("TextButton", panel, {
     Name = "Minimize", Position = UDim2.new(1, -48, 0, 4), Size = UDim2.fromOffset(44, 44),
